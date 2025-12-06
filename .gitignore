@@ -1,0 +1,87 @@
+# ============================================
+# .gitignore for CivicSense Recommender System
+# ============================================
+
+# ========== MODEL FILES (LARGE) ==========
+# PyTorch models
+models/*.pt
+models/*.pth
+models/*.pkl
+models/*.npy
+
+# FAISS indexes
+models/*.faiss
+models/*.index
+
+# CSV data files (can be large)
+models/*.csv
+models/translated_reviews.csv
+models/augmented_reviews.csv
+
+# ========== PYTHON ==========
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# PyCharm
+.idea/
+
+# VS Code
+.vscode/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# ========== NODE / REACT ==========
+# Dependencies
+frontend/node_modules/
+node_modules/
+
+# Production build
+frontend/build/
+frontend/dist/
+
+# Testing
+frontend/coverage/
+
+# Misc
+frontend/.DS_Store
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# Logs
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# ========== SYSTEM FILES ==========
+.DS_Store
+Thumbs.db
+
+# ========== ENVIRONMENT VARIABLES ==========
+.env
+.env.local
+
+# ========== LOGS ==========
+*.log
+
+# ========== TEMPORARY FILES ==========
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# ========== CACHE ==========
+.cache/
+*.cache
